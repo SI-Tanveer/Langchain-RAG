@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+langchain-text-splitters
+openai
+chromadb
+langchain-openai
+langchain-postgres 
+psycopg-binary 
+pgvector
+python-dotenv
